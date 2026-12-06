@@ -38,16 +38,15 @@
     </a>
 
     <!--
-      ピックアップ3点。
-      ・PCで左右交互にしたくない場合は、下の class="picks zigzag" から " zigzag" を消してください
-      ・アイコンを画像にするには、<span class="icon"> の中身を
-        <img src="images/ファイル名.png" alt=""> に置き換えます（正方形の画像がおすすめ）
+      ピックアップ（縦並び・横線区切り）。
+      ・アイコン画像：<img src="..."> のURLを書き換え（正方形・512pxなど。表示は56pxに固定）
+      ・アイコンの大きさ：style.css 冒頭の --icon-size
       ・追加は <li class="pick"> ... </li> をコピー
     -->
-    <ul class="picks zigzag">
+    <ul class="picks">
       <li class="pick">
         <a href="https://lblt-labo.github.io/katairo/">
-          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/katairo/main/icon-512.png" alt=""></span>
+          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/katairo/main/icon-512.png" width="56" height="56" alt="" loading="lazy"></span>
           <span class="pick-text">
             <span class="pick-name">かたちあつめ いろあつめ</span>
             <span class="pick-desc">まちのなかをよくみるアプリ</span>
@@ -56,7 +55,7 @@
       </li>
       <li class="pick">
         <a href="https://lblt-labo.github.io/moshimo1mon/">
-          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/moshimo1mon/main/icon-512.png" alt=""></span>
+          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/moshimo1mon/main/icon-512.png" width="56" height="56" alt="" loading="lazy"></span>
           <span class="pick-text">
             <span class="pick-name">もしもいちもん</span>
             <span class="pick-desc">1日1問で完成するエンディングノート</span>
@@ -65,7 +64,7 @@
       </li>
       <li class="pick">
         <a href="https://lblt-labo.github.io/iroharo/">
-          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/iroharo/main/icon-512.png" alt=""></span>
+          <span class="icon"><img src="https://raw.githubusercontent.com/lblt-labo/iroharo/main/icon-512.png" width="56" height="56" alt="" loading="lazy"></span>
           <span class="pick-text">
             <span class="pick-name">いろはろ</span>
             <span class="pick-desc">「今日の色」を重ねるアプリ</span>
@@ -88,9 +87,9 @@
     <h2>リンク</h2>
     <ul class="links">
       <li><a href="https://github.com/lblt-labo"><span class="l-name">GitHub</span><span class="l-note">作ったものの置き場</span></a></li>
-      <li><a href="https://x.com/lblt_labo"><span class="l-name">X</span><span class="l-note">ふだんのこと・DMはこちら</span></a></li>
-      <li><a href="https://note.com/lblt_labo"><span class="l-name">note</span><span class="l-note">作ったものの背景やお問い合わせ</span></a></li>
-      <li><a href="https://aimanavo.com/c/lblt_labo"><span class="l-name">AimanaVo</span><span class="l-note">プロフィールページ</span></a></li>
+      <li><a href="https://x.com/lblt_labo"><span class="l-name">X</span><span class="l-note">各種お知らせ・DM</span></a></li>
+      <li><a href="https://note.com/lblt_labo"><span class="l-name">note</span><span class="l-note">開発ノート・お問い合わせ</span></a></li>
+      <li><a href="https://aimanavo.com/c/lblt_labo"><span class="l-name">AimanaVo</span><span class="l-note">エッセイ</span></a></li>
     </ul>
   </section>
 

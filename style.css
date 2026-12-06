@@ -18,10 +18,11 @@
   /* --- 寸法 --- */
   --measure: 38rem;                        /* 全体の幅 */
   --gap-block: clamp(3rem, 8vw, 5rem);     /* セクション間 */
-  --icon-size: 4.5rem;                     /* アイコンの大きさ */
+  --icon-size: 56px;                       /* アイコンの大きさ（固定） */
 }
 
-* { box-sizing: border-box; }
+/* 全要素にゴシックを適用（明朝・セリフは使わない） */
+* { box-sizing: border-box; font-family: var(--font); }
 html { -webkit-text-size-adjust: 100%; }
 
 body {
@@ -89,27 +90,17 @@ h2 { font-size: 1.15rem; line-height: 1.6; margin-bottom: 1rem; }
 
 .icon {
   flex: none;
-  display: grid;
-  place-items: center;
   width: var(--icon-size);
   height: var(--icon-size);
-  border-radius: 18%;
-  background: var(--icon-bg);
-  color: var(--ink-sub);
-  font-weight: 700;
-  font-size: 1.4rem;
+  border-radius: 22%;
+  background: var(--icon-bg);   /* 画像が読み込めない時の下地 */
   overflow: hidden;
 }
-.icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.icon img { display: block; width: var(--icon-size); height: var(--icon-size); object-fit: cover; }
 
 .pick-text { display: block; }
 .pick-name { display: block; font-weight: 700; line-height: 1.6; transition: color 0.2s; }
 .pick-desc { display: block; font-size: 0.85rem; color: var(--ink-sub); line-height: 1.7; }
-
-/* 広い画面で左右交互（HTMLの class="picks zigzag" から zigzag を消せば解除） */
-@media (min-width: 720px) {
-  .zigzag .pick:nth-child(even) a { flex-direction: row-reverse; text-align: right; }
-}
 
 /* ---------- ご相談 ---------- */
 .how { margin-top: 1.4rem; }
